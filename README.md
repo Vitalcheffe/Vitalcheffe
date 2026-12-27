@@ -1,6 +1,6 @@
 <h1 align="center">VitalCheffe</h1>
 <p align="center">
-  <em>Casablanca, Morocco — autonomous systems, sensor fusion, engineering simulation</em>
+  <em>hi</em>
 </p>
 <p align="center">
   <a href="https://github.com/Vitalcheffe?tab=repositories"><img src="https://img.shields.io/badge/repos-8%20public-181717?style=flat-square" alt="repos"></a>
